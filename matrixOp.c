@@ -1,4 +1,4 @@
-#include"matrixOp2.h"
+#include"matrixOp.h"
 float*matrixMultiply3x3(float* A, float* B)
 {
     float* C = (float*)malloc(9 * sizeof(float));
